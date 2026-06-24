@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Hiba Zahid 👋
 
-<!--
-**Hiba-Zahid55/Hiba-Zahid55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Student at Lahore Garrison University
 
-Here are some ideas to get you started:
+## Skills
+- HTML, CSS, JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- SQL
+- FastAPI
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+🚀 MERN Candle Store Website
+
+🚀 Kidney Disease Prediction System
+
+🚀 Pharmacy Management System
+
+## Currently Learning
+- Advanced React
+- Backend Development
+- Machine Learning
+
+📫 Email: hibazahidzahid51@gmail.com
